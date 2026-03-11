@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Политика конфиденциальности — Bulka</title>
+    <meta name="description"
+        content="Политика конфиденциальности мобильного приложения Bulka для управления бизнесом и контроля посещаемости сотрудников.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #FAFAF8;
+            color: #1F2937;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #A98467 0%, #D4A373 50%, #E8C9A0 100%);
+            padding: 60px 20px 50px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 60%);
+            animation: pulse 8s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 0.5;
+            }
+
+            50% {
+                transform: scale(1.1);
+                opacity: 0.8;
+            }
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 72px;
+            height: 72px;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin-bottom: 20px;
+            font-size: 32px;
+            color: #fff;
+            font-weight: 800;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .header h1 {
+            font-size: 28px;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .header p {
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.85);
+            font-weight: 500;
+        }
+
+        /* Main content */
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 20px 80px;
+        }
+
+        .meta-info {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+            padding: 20px 24px;
+            background: #fff;
+            border-radius: 16px;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+        }
+
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .meta-label {
+            font-size: 11px;
+            font-weight: 600;
+            color: #9CA3AF;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .meta-value {
+            font-size: 14px;
+            font-weight: 600;
+            color: #374151;
+        }
+
+        /* Sections */
+        .section {
+            margin-bottom: 36px;
+        }
+
+        .section-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, #D4A373, #A98467);
+            color: #fff;
+            font-size: 14px;
+            font-weight: 700;
+            border-radius: 10px;
+            margin-bottom: 12px;
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 16px;
+            letter-spacing: -0.3px;
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #374151;
+            margin: 20px 0 10px;
+        }
+
+        p {
+            font-size: 15px;
+            color: #4B5563;
+            margin-bottom: 12px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 12px 0;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 10px;
+            font-size: 15px;
+            color: #4B5563;
+        }
+
+        ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 9px;
+            width: 8px;
+            height: 8px;
+            background: #D4A373;
+            border-radius: 50%;
+        }
+
+        /* Data table */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #E5E7EB;
+        }
+
+        .data-table th {
+            background: #F9FAFB;
+            font-size: 12px;
+            font-weight: 600;
+            color: #6B7280;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 1px solid #E5E7EB;
+        }
+
+        .data-table td {
+            padding: 12px 16px;
+            font-size: 14px;
+            color: #374151;
+            border-bottom: 1px solid #F3F4F6;
+        }
+
+        .data-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .data-table tr:hover td {
+            background: #FEFCE8;
+        }
+
+        /* Permission badges */
+        .permission-card {
+            background: #fff;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            border-radius: 14px;
+            padding: 20px;
+            margin-bottom: 12px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+            transition: transform 0.2s;
+        }
+
+        .permission-card:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .permission-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        .permission-icon.camera {
+            background: #DBEAFE;
+        }
+
+        .permission-icon.mic {
+            background: #FEE2E2;
+        }
+
+        .permission-icon.location {
+            background: #D1FAE5;
+        }
+
+        .permission-icon.photo {
+            background: #F3E8FF;
+        }
+
+        .permission-icon.notification {
+            background: #FEF3C7;
+        }
+
+        .permission-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #111827;
+            margin-bottom: 6px;
+        }
+
+        .permission-desc {
+            font-size: 14px;
+            color: #6B7280;
+            line-height: 1.6;
+        }
+
+        /* Highlight box */
+        .highlight-box {
+            background: linear-gradient(135deg, #FAEDCD 0%, #FEFCE8 100%);
+            border-radius: 14px;
+            padding: 20px 24px;
+            margin: 20px 0;
+            border-left: 4px solid #D4A373;
+        }
+
+        .highlight-box p {
+            color: #92400E;
+            font-weight: 500;
+            margin: 0;
+        }
+
+        /* Contact card */
+        .contact-card {
+            background: linear-gradient(135deg, #1F2937 0%, #374151 100%);
+            border-radius: 20px;
+            padding: 32px;
+            margin-top: 40px;
+            color: #fff;
+            text-align: center;
+        }
+
+        .contact-card h2 {
+            color: #fff;
+            margin-bottom: 8px;
+        }
+
+        .contact-card p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 20px;
+        }
+
+        .contact-email {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(8px);
+            padding: 12px 24px;
+            border-radius: 12px;
+            color: #fff;
+            font-weight: 600;
+            font-size: 16px;
+            text-decoration: none;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            transition: background 0.2s;
+        }
+
+        .contact-email:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 13px;
+            color: #9CA3AF;
+        }
+
+        .footer a {
+            color: #D4A373;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .header {
+                padding: 40px 16px 36px;
+            }
+
+            .header h1 {
+                font-size: 24px;
+            }
+
+            .container {
+                padding: 24px 16px 60px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            .meta-info {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .data-table {
+                font-size: 13px;
+            }
+
+            .data-table th,
+            .data-table td {
+                padding: 10px 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">B</div>
+            <h1>Политика конфиденциальности</h1>
+            <p>Мобильное приложение Bulka</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <div class="meta-info">
+            <div class="meta-item">
+                <span class="meta-label">Приложение</span>
+                <span class="meta-value">Bulka</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Разработчик</span>
+                <span class="meta-value">ИП «Bulka»</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Дата вступления</span>
+                <span class="meta-value">19 февраля 2026 г.</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Версия</span>
+                <span class="meta-value">1.0</span>
+            </div>
+        </div>
+
+        <!-- Section 1 -->
+        <section class="section">
+            <div class="section-number">1</div>
+            <h2>Общие положения</h2>
+            <p>Настоящая Политика конфиденциальности (далее — «Политика») регулирует порядок сбора, хранения, обработки
+                и защиты персональных данных пользователей мобильного приложения <strong>Bulka</strong> (далее —
+                «Приложение»).</p>
+            <p>Приложение предназначено для управления бизнес-процессами: контроля посещаемости сотрудников, обмена
+                сообщениями в корпоративном чате, отправки отчётов по точкам бизнеса и управления задачами.</p>
+            <p>Используя Приложение, вы подтверждаете согласие с настоящей Политикой. Если вы не согласны с её
+                условиями, пожалуйста, не используйте Приложение.</p>
+        </section>
+
+        <!-- Section 2 -->
+        <section class="section">
+            <div class="section-number">2</div>
+            <h2>Какие данные мы собираем</h2>
+            <p>Мы собираем следующие категории данных для обеспечения работы Приложения:</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Тип данных</th>
+                        <th>Цель сбора</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Имя, фамилия</strong></td>
+                        <td>Идентификация сотрудника в системе</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Логин</strong></td>
+                        <td>Авторизация в приложении</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Номер телефона</strong></td>
+                        <td>Связь и уникальная идентификация</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Дата рождения</strong></td>
+                        <td>Управление кадрами</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Фотография профиля</strong></td>
+                        <td>Визуальная идентификация в чате</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Геолокация</strong></td>
+                        <td>Контроль присутствия на рабочем месте</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Фото с камеры</strong></td>
+                        <td>Фото-фиксация прихода/ухода со смены</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Голосовые сообщения</strong></td>
+                        <td>Обмен сообщениями в корпоративном чате</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Push-токен устройства</strong></td>
+                        <td>Отправка уведомлений о задачах, сменах</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Section 3 -->
+        <section class="section">
+            <div class="section-number">3</div>
+            <h2>Разрешения устройства</h2>
+            <p>Приложение запрашивает следующие разрешения. Каждое из них необходимо для конкретной функции и
+                запрашивается только при первом использовании:</p>
+
+            <div class="permission-card">
+                <div class="permission-icon camera">📷</div>
+                <div class="permission-title">Камера</div>
+                <div class="permission-desc">Используется для фото-фиксации посещаемости сотрудника при начале и
+                    окончании рабочей смены. Фотографии хранятся на защищённом сервере и доступны только администратору.
+                </div>
+            </div>
+
+            <div class="permission-card">
+                <div class="permission-icon mic">🎙️</div>
+                <div class="permission-title">Микрофон</div>
+                <div class="permission-desc">Используется исключительно для записи голосовых сообщений в корпоративном
+                    чате. Запись начинается только по действию пользователя (нажатие кнопки) и не ведётся в фоновом
+                    режиме.</div>
+            </div>
+
+            <div class="permission-card">
+                <div class="permission-icon location">📍</div>
+                <div class="permission-title">Геолокация</div>
+                <div class="permission-desc">Используется для проверки нахождения сотрудника в зоне рабочей точки
+                    (филиала) во время активной смены. Геолокация в фоновом режиме используется только при активной
+                    смене для автоматического контроля присутствия. Данные не передаются третьим лицам.</div>
+            </div>
+
+            <div class="permission-card">
+                <div class="permission-icon photo">🖼️</div>
+                <div class="permission-title">Фотогалерея</div>
+                <div class="permission-desc">Используется для загрузки фотографии профиля и отправки изображений в
+                    корпоративном чате. Приложение не получает доступ ко всей галерее — выбор осуществляется
+                    пользователем через системный пикер.</div>
+            </div>
+
+            <div class="permission-card">
+                <div class="permission-icon notification">🔔</div>
+                <div class="permission-title">Push-уведомления</div>
+                <div class="permission-desc">Используются для информирования сотрудников о новых задачах, изменениях в
+                    расписании смен, новых сообщениях в чате и важных объявлениях от администратора.</div>
+            </div>
+        </section>
+
+        <!-- Section 4 -->
+        <section class="section">
+            <div class="section-number">4</div>
+            <h2>Как мы используем данные</h2>
+            <p>Персональные данные используются исключительно для следующих целей:</p>
+            <ul>
+                <li>Авторизация и идентификация сотрудников в системе</li>
+                <li>Контроль посещаемости и учёт рабочего времени</li>
+                <li>Отправка отчётов по точкам бизнеса администратору</li>
+                <li>Обмен сообщениями в корпоративном чате (текст, фото, голосовые)</li>
+                <li>Отправка push-уведомлений о задачах и сменах</li>
+                <li>Управление расписанием работы в филиалах</li>
+                <li>Формирование отчётов для администратора о присутствии сотрудников</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p>⚡ Мы <strong>не используем</strong> данные для рекламы, не продаём и не передаём их третьим лицам за
+                    пределами описанных целей.</p>
+            </div>
+        </section>
+
+        <!-- Section 5 -->
+        <section class="section">
+            <div class="section-number">5</div>
+            <h2>Хранение и защита данных</h2>
+            <p>Все данные хранятся на защищённых серверах <strong>Supabase</strong> (облачная платформа, соответствующая
+                стандартам SOC 2 Type II). Передача данных между Приложением и сервером осуществляется по зашифрованному
+                протоколу <strong>HTTPS (TLS 1.2+)</strong>.</p>
+            <p>Мы применяем следующие меры защиты:</p>
+            <ul>
+                <li>Шифрование данных при передаче (TLS/SSL)</li>
+                <li>Контроль доступа на уровне строк (Row Level Security)</li>
+                <li>Аутентификация с использованием JWT-токенов</li>
+                <li>Автоматическое обновление сессий</li>
+                <li>Хранение сессий в зашифрованном хранилище устройства</li>
+            </ul>
+        </section>
+
+        <!-- Section 6 -->
+        <section class="section">
+            <div class="section-number">6</div>
+            <h2>Геолокация в фоновом режиме</h2>
+            <p>Приложение может использовать геолокацию в фоновом режиме <strong>только при активной рабочей
+                    смене</strong> сотрудника. Это необходимо для:</p>
+            <ul>
+                <li>Автоматической проверки нахождения в зоне рабочей точки (геозона)</li>
+                <li>Уведомления администратора, если сотрудник покинул зону филиала во время смены</li>
+            </ul>
+            <p>Фоновая геолокация <strong>прекращается автоматически</strong> после окончания смены. Данные о
+                местоположении не хранятся в виде истории маршрутов — фиксируется только факт нахождения внутри или вне
+                зоны филиала.</p>
+
+            <div class="highlight-box">
+                <p>📍 Геолокация в фоновом режиме активна <strong>только во время рабочей смены</strong>. Вне смены
+                    отслеживание не производится.</p>
+            </div>
+        </section>
+
+        <!-- Section 7 -->
+        <section class="section">
+            <div class="section-number">7</div>
+            <h2>Передача данных третьим лицам</h2>
+            <p>Мы <strong>не продаём</strong> и <strong>не передаём</strong> персональные данные пользователей третьим
+                лицам, за исключением следующих случаев:</p>
+            <ul>
+                <li><strong>Supabase Inc.</strong> — хранение данных на облачных серверах (обработчик данных)</li>
+                <li><strong>Expo / EAS</strong> — доставка push-уведомлений (токены устройств)</li>
+                <li><strong>Требования закона</strong> — по запросу уполномоченных государственных органов в
+                    соответствии с законодательством Республики Казахстан</li>
+            </ul>
+        </section>
+
+        <!-- Section 8 -->
+        <section class="section">
+            <div class="section-number">8</div>
+            <h2>Права пользователей</h2>
+            <p>Вы имеете право:</p>
+            <ul>
+                <li>Запросить информацию о ваших персональных данных, которые мы обрабатываем</li>
+                <li>Запросить исправление неточных данных</li>
+                <li>Запросить удаление ваших данных (при увольнении или по запросу)</li>
+                <li>Отозвать согласие на обработку персональных данных</li>
+                <li>Отключить push-уведомления в настройках устройства</li>
+                <li>Отозвать разрешения (камера, микрофон, геолокация) в настройках устройства</li>
+            </ul>
+            <p>Для реализации ваших прав обратитесь к администратору вашей организации или напишите нам на электронную
+                почту, указанную ниже.</p>
+        </section>
+
+        <!-- Section 9 -->
+        <section class="section">
+            <div class="section-number">9</div>
+            <h2>Удаление аккаунта и данных</h2>
+            <p>Вы можете запросить полное удаление вашего аккаунта и связанных персональных данных, обратившись к
+                администратору организации или написав на нашу электронную почту.</p>
+            <p>При удалении аккаунта будут удалены:</p>
+            <ul>
+                <li>Данные профиля (имя, телефон, фото)</li>
+                <li>Фотографии посещаемости</li>
+                <li>Голосовые сообщения и файлы чата</li>
+                <li>Push-токен устройства</li>
+            </ul>
+            <p>Обработка запроса на удаление может занять до 30 рабочих дней.</p>
+        </section>
+
+        <!-- Section 10 -->
+        <section class="section">
+            <div class="section-number">10</div>
+            <h2>Дети</h2>
+            <p>Приложение предназначено для использования совершеннолетними лицами (18+) в рамках трудовых отношений. Мы
+                не собираем сознательно данные лиц младше 18 лет.</p>
+        </section>
+
+        <!-- Section 11 -->
+        <section class="section">
+            <div class="section-number">11</div>
+            <h2>Изменения в Политике</h2>
+            <p>Мы можем обновлять настоящую Политику конфиденциальности. Актуальная версия всегда доступна по данному
+                адресу. При существенных изменениях мы уведомим пользователей через push-уведомление или объявление в
+                Приложении.</p>
+        </section>
+
+        <!-- Contact -->
+        <div class="contact-card">
+            <h2>Связаться с нами</h2>
+            <p>Если у вас есть вопросы о конфиденциальности ваших данных</p>
+            <a href="mailto:karakatakyn@icloud.com" class="contact-email">
+                ✉️ karakatakyn@icloud.com
+            </a>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Bulka. Все права защищены.</p>
+    </footer>
+
+</body>
+
+</html>
